@@ -6,6 +6,10 @@ For one kind of call: [Zoom interviews](https://interviewwhisperer.app/zoom-inte
 
 ## Free, with no sign-up
 
+- [Interview practice](https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=profile&utm_campaign=gh_profile): say your answer out loud, then see your words, time and pace. It does the job of [Google's Interview Warmup](https://interviewwhisperer.app/google-interview-warmup-alternative?utm_source=github&utm_medium=profile&utm_campaign=gh_profile), which ended in December 2025.
+- [AI mock interview](https://interviewwhisperer.app/tools/ai-mock-interview?utm_source=github&utm_medium=profile&utm_campaign=gh_profile): a voice asks, listens and follows up on what you said. Also in the form that [Mercor and micro1](https://interviewwhisperer.app/ai-interviews?utm_source=github&utm_medium=profile&utm_campaign=gh_profile) use.
+- [HireVue practice](https://interviewwhisperer.app/tools/hirevue-practice?utm_source=github&utm_medium=profile&utm_campaign=gh_profile): a question, a clock and your camera. The video stays in your browser.
+- [Call Brenda](https://interviewwhisperer.app/ai-interview-karen?utm_source=github&utm_medium=profile&utm_campaign=gh_profile): an AI interviewer with a form, a mug that says NO and very little patience. She hangs up on almost everybody.
 - [Interview answer generator](https://interviewwhisperer.app/tools/interview-answer-generator?utm_source=github&utm_medium=profile&utm_campaign=gh_profile): your rough notes become an answer to say out loud. It never makes up your story.
 - [STAR answer generator](https://interviewwhisperer.app/tools/star-method-answer-generator?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
 - [Interview prep plan](https://interviewwhisperer.app/tools/interview-prep-plan?utm_source=github&utm_medium=profile&utm_campaign=gh_profile), day by day
@@ -25,9 +29,10 @@ Each page names the day we read the prices. We make one of these tools, and the 
 - [What is really free, and for how many minutes](https://interviewwhisperer.app/free-ai-interview-assistants?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
 - [The cheapest one for your number of interviews](https://interviewwhisperer.app/cheapest-ai-interview-assistants?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
 - [How the prices changed since 2024](https://interviewwhisperer.app/ai-interview-tool-price-increases?utm_source=github&utm_medium=profile&utm_campaign=gh_profile) ([data](https://github.com/QuietIntelligenceLLC/ai-interview-tool-prices))
+- [Which tool runs where](https://interviewwhisperer.app/runs-on?utm_source=github&utm_medium=profile&utm_campaign=gh_profile): Mac, Windows, Linux, phones and browsers
 - [Which ones run on an iPhone or on Android](https://interviewwhisperer.app/ai-interview-assistant-mobile-app?utm_source=github&utm_medium=profile&utm_campaign=gh_profile), and [which ones run on Linux or a Chromebook](https://interviewwhisperer.app/ai-interview-assistant-linux?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
 - [Open source ones on GitHub, and two projects with no app in them](https://interviewwhisperer.app/ai-interview-assistant-github?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
-- [Free alternatives to Cluely](https://interviewwhisperer.app/free-cluely-alternatives?utm_source=github&utm_medium=profile&utm_campaign=gh_profile), [Cluely against Parakeet AI](https://interviewwhisperer.app/compare/cluely-vs-parakeet-ai?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
+- [Alternatives to Cluely](https://interviewwhisperer.app/alternatives/cluely?utm_source=github&utm_medium=profile&utm_campaign=gh_profile) ([19 tools by price and 18 open-source ones, as a list on GitHub](https://github.com/QuietIntelligenceLLC/cluely-alternatives)), [the free ones](https://interviewwhisperer.app/free-cluely-alternatives?utm_source=github&utm_medium=profile&utm_campaign=gh_profile), [Cluely against Parakeet AI](https://interviewwhisperer.app/compare/cluely-vs-parakeet-ai?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
 - [Promo codes that work, and the ones that don't](https://interviewwhisperer.app/ai-interview-promo-codes?utm_source=github&utm_medium=profile&utm_campaign=gh_profile), [how to cancel](https://interviewwhisperer.app/how-to-cancel?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
 - [All reviews](https://interviewwhisperer.app/reviews?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
 
