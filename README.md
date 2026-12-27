@@ -14,6 +14,11 @@ For one kind of call: [Zoom interviews](https://interviewwhisperer.app/zoom-inte
 - [STAR answer generator](https://interviewwhisperer.app/tools/star-method-answer-generator?utm_source=github&utm_medium=profile&utm_campaign=gh_profile)
 - [Interview prep plan](https://interviewwhisperer.app/tools/interview-prep-plan?utm_source=github&utm_medium=profile&utm_campaign=gh_profile), day by day
 
+## Free skills for Claude, Codex and Cursor
+
+- [tell-me-about-a-time](https://github.com/QuietIntelligenceLLC/tell-me-about-a-time): finds the interview stories in your git history, with the commit behind each claim. What git can't know stays a blank.
+- [tough-mock-interview](https://github.com/QuietIntelligenceLLC/tough-mock-interview): a mock interviewer that stays in the role and asks the follow-up. With a test: four Claude models gave the same greatest weakness in 137 of 200 answers.
+
 ## What we tested
 
 - [How 18 "undetectable" interview apps hide on a Mac](https://interviewwhisperer.app/undetectable-ai-interview-assistants?utm_source=github&utm_medium=profile&utm_campaign=gh_profile): one setting, and where it fails ([script and data](https://github.com/QuietIntelligenceLLC/how-interview-apps-hide))
